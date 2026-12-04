@@ -1,6 +1,12 @@
 # Sunset Drive
 
-Install: `omarchy theme install https://github.com/Tometri/omarchy-sunset-drive-theme`
+Install (in Omalauncher's Linux terminal — not Termux):
+
+```
+git clone https://github.com/Tometri/omarchy-sunset-drive-theme.git ~/.config/omarchy/themes/sunset-drive
+```
+
+Then pick "Sunset Drive" in the style screen (long-press home). The `omarchy theme install` / `omarchy-theme-set` commands don't exist in Omalauncher's Linux — the clone above is the install.
 
 An Omarchy theme for Omalauncher, built from the city-pop / synthwave
 side of Tree's music.
@@ -36,6 +42,4 @@ Dusk plum background, coral-pink sun, chrome-teal grid ocean.
   orange-red. Linux file-manager icons only; Android app icons are not
   recolored by themes.
 
-**Apply:** `omarchy-theme-set sunset-drive` in the Linux terminal, or
-pick "Sunset Drive" in the style screen (long-press home). Cycle the
-wallpaper with `omarchy-theme-bg-next`.
+**Apply:** pick "Sunset Drive" in the style screen (long-press home) after cloning. There is no `omarchy-theme-set` command in Omalauncher's Linux.
