@@ -1,0 +1,39 @@
+# Sunset Drive — an Omarchy/Omalauncher theme
+# The city-pop / synthwave side of Tree's SoundCloud: Anri, Miki Matsubara,
+# Akina Nakamori, Nujabes, future funk and synthwave (Nov 2023 - Mar 2025),
+# plus the hyperpop/rave run and the chrome-teal glow of the wallpaper.
+#
+# Palette story:
+# - background: deep plum-indigo dusk #17101f — the record sleeve at
+#   sunset, darker than the sky it pictures so text stays readable.
+# - foreground: warm cream #ffe9d6 — sunset-lit text.
+# - accent / red: coral pink #ff4d6d — the giant sun on the wallpaper.
+# - yellow: sunset gold #ffb454 — "Stay With Me" summer evenings.
+# - cyan: chrome teal #2dd4bf — the grid ocean, the future-funk chrome.
+# - magenta: synthwave haze purple.
+# All values are quoted #RRGGBB, all 22 keys present (Omarchy requires all).
+
+accent               = "#ff4d6d"
+cursor               = "#fff3e6"
+foreground           = "#ffe9d6"
+background           = "#17101f"
+selection_foreground = "#17101f"
+selection_background = "#ff4d6d"
+
+# 16-color terminal palette (ANSI 0-15)
+color0  = "#17101f"  # black
+color1  = "#ff4d6d"  # red (coral pink)
+color2  = "#2fd6a3"  # green
+color3  = "#ffb454"  # yellow (sunset gold)
+color4  = "#7a86ff"  # blue
+color5  = "#e879f9"  # magenta
+color6  = "#2dd4bf"  # cyan (chrome teal)
+color7  = "#e8dccf"  # white
+color8  = "#574a63"  # bright black
+color9  = "#ff7a90"  # bright red
+color10 = "#7ee2a8"  # bright green
+color11 = "#ffd479"  # bright yellow
+color12 = "#9aa8ff"  # bright blue
+color13 = "#f0a6ff"  # bright magenta
+color14 = "#5eead4"  # bright cyan
+color15 = "#fff6ec"  # bright white
